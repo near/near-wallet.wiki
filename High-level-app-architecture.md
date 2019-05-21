@@ -2,9 +2,9 @@
 
 ## Prerequisites
  
-https://redux.js.org/advanced/async-actions
-https://redux.js.org/advanced/middleware#seven-examples
-https://redux-actions.js.org/
+* https://redux.js.org/advanced/async-actions
+* https://redux.js.org/advanced/middleware#seven-examples
+* https://redux-actions.js.org/
 
 ## Async request dataflow overview
 
