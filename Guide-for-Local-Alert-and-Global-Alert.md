@@ -6,7 +6,7 @@ There is a separate reducer: `status`, that holds all alerts state:
 * `localAlert` - used to show Local Alert
 
 ## HOW TO USE
-1. Global Alert can be shown in three ways:
+### 1. Global Alert can be shown in three ways:
 * `showAlert` added to action meta
 example: https://github.com/near/near-wallet/blob/master/src/actions/account.js#L327
 
@@ -27,10 +27,10 @@ All of these methods used the same additional params:
 * `messageCodeHeader` - for custom header translation id in global Alert
 source: https://github.com/near/near-wallet/blob/master/src/utils/alerts.js#L4
 
-2. `actionsPending` will check if action or actions are in a pending state - it takes a string or array of strings as param.
+### 2. `actionsPending` will check if action or actions are in a pending state - it takes a string or array of strings as param.
 example: https://github.com/near/near-wallet/blob/master/src/components/accounts/ledger/SetupLedgerSuccess.js#L14
 
-3. In `walletError` translation id suffix (`walletErrorCodes`) is added automatically. All walletError codes are stored in `walletErrorCodes` object in a translation file.
+### 3. In `walletError` translation id suffix (`walletErrorCodes`) is added automatically. All walletError codes are stored in `walletErrorCodes` object in a translation file.
 example: https://github.com/near/near-wallet/blob/master/src/utils/wallet.js#L505
 translation: https://github.com/near/near-wallet/blob/master/src/translations/en.global.json#L100
 
