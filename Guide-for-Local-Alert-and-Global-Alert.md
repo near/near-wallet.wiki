@@ -1,11 +1,11 @@
-# REDUX STATE
+## REDUX STATE
 There is a separate reducer: `status`, that holds all alerts state:
 * `actionStatus` - stores status for all actions that were dispatched (it's not erased). It has a form of an object instead of an object array, so it's easier to handle. It also stores all error info for every dispatched action.
 * `mainLoader` - shows if all actions are ready - it's `true` if there is at least one action that is still pending.
 * `globalAlert` - used to show Global Alerts
 * `localAlert` - used to show Local Alert
 
-# HOW TO USE
+## HOW TO USE
 1. Global Alert can be shown in three ways:
 * `showAlert` added to action meta
 example: https://github.com/near/near-wallet/blob/master/src/actions/account.js#L327
@@ -34,7 +34,7 @@ example: https://github.com/near/near-wallet/blob/master/src/components/accounts
 example: https://github.com/near/near-wallet/blob/master/src/utils/wallet.js#L505
 translation: https://github.com/near/near-wallet/blob/master/src/translations/en.global.json#L100
 
-# ADDITIONALLY
+## ADDITIONALLY
 1. Global Alert now handles multiple alerts, so if there is a need we can display several alerts.
 2. All alerts translations are in one object in the translation file.
 3. `actionsStatus` redux object has a pending state for every action.
