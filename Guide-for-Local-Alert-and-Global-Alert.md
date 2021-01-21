@@ -31,7 +31,7 @@ source: https://github.com/near/near-wallet/blob/master/src/utils/alerts.js#L4
 example: https://github.com/near/near-wallet/blob/master/src/components/accounts/ledger/SetupLedgerSuccess.js#L14
 
 ### 3. In `walletError` translation id suffix (`walletErrorCodes`) is added automatically. All walletError codes are stored in `walletErrorCodes` object in a translation file.
-example: https://github.com/near/near-wallet/blob/master/src/utils/wallet.js#L505
+example: https://github.com/near/near-wallet/blob/master/src/utils/wallet.js#L505 
 translation: https://github.com/near/near-wallet/blob/master/src/translations/en.global.json#L100
 
 ## ADDITIONALLY
