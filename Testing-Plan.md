@@ -81,6 +81,10 @@ Repeat steps 1-7, choosing email/phone as the recovery method
 3. Change the URL to https://wallet.staging.near.org
 4. Confirm the transaction
 5. Click on some of the pixels
+#### Create account on staging
+* Fund with an existing account
+* Manual deposit
+
 #### Transaction signing via an app
 1. Go to https://berryclub.io
 2. Click “Log in with NEAR Wallet”
