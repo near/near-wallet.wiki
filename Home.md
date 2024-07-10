@@ -1,3 +1,5 @@
+## A new era for NEAR wallets
+
 ***
 ## Find the right wallet for you.
 
